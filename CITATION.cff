@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this certificate or code, please cite it as below."
+title: "Chau's degree-seven independent exact cover problem: N(7) = 1,235,520"
+authors:
+  - name: "Trentmeta"
+date-released: 2026-12-27
+abstract: >-
+  Certificate and verifiers for a 7-regular graph on 1,235,520 vertices with
+  independent exact r-covers for every r = 1..7, attaining the lower bound
+  for Hou Tin Chau's degree-seven problem. Prepared with AI assistance.
+  Computationally verified; not externally peer reviewed.
+license: MIT
